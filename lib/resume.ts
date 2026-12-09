@@ -46,10 +46,22 @@ export const spec: { label: string; value: string }[] = [
 
 /** The four things Alessandro is known for — the feature strip under the lead. */
 export const marks: { title: string; note: string }[] = [
-  { title: "Production AI", note: "LLM & conversational systems on live traffic, not demos" },
-  { title: "End to end", note: "Data model, backend, frontend, deploy, self-hosted infra" },
-  { title: "Designer's eye", note: "Formal training in graphics, branding, and typography" },
-  { title: "Real range", note: "Employee & freelance · web, mobile, e-commerce, DevOps" },
+  {
+    title: "Production AI",
+    note: "LLM & conversational systems on live traffic, not demos",
+  },
+  {
+    title: "End to end",
+    note: "Data model, backend, frontend, deploy, self-hosted infra",
+  },
+  {
+    title: "Designer's eye",
+    note: "Formal training in graphics, branding, and typography",
+  },
+  {
+    title: "Real range",
+    note: "Employee & freelance · web, mobile, e-commerce, DevOps",
+  },
 ]
 
 export const links: Link[] = [
@@ -60,7 +72,13 @@ export const links: Link[] = [
     handle: "in/alessandro-zanni",
   },
   ...(GITHUB_URL
-    ? [{ label: "github", href: GITHUB_URL, handle: GITHUB_URL.replace("https://", "") }]
+    ? [
+        {
+          label: "github",
+          href: GITHUB_URL,
+          handle: GITHUB_URL.replace("https://", ""),
+        },
+      ]
     : []),
 ]
 
@@ -141,7 +159,16 @@ export const experience: Job[] = [
       "Mobile Applications — created iOS and Android applications (Ionic Framework)",
       "Client Relations — maintained direct communication with clients to understand needs and deliver tailored solutions",
     ],
-    stack: ["PHP", "Vanilla JS", "Vue.js", "Angular", "Ionic", "HTML5", "CSS3", "SQL"],
+    stack: [
+      "PHP",
+      "Vanilla JS",
+      "Vue.js",
+      "Angular",
+      "Ionic",
+      "HTML5",
+      "CSS3",
+      "SQL",
+    ],
   },
   {
     role: "Trainee Graphic Designer",
@@ -179,7 +206,15 @@ export const education = [
 export const inventory: { bin: string; items: string[] }[] = [
   {
     bin: "Languages & frameworks",
-    items: ["TypeScript", "React", "Next.js", "Vue.js", "Angular", "Node.js", "Express"],
+    items: [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Vue.js",
+      "Angular",
+      "Node.js",
+      "Express",
+    ],
   },
   { bin: "Databases", items: ["PostgreSQL", "MySQL", "Firebase", "MongoDB"] },
   {
@@ -197,9 +232,16 @@ export const inventory: { bin: string; items: string[] }[] = [
   },
   {
     bin: "Design",
-    items: ["Adobe CS (Photoshop, Illustrator)", "UI/UX principles", "Mobile-first design"],
+    items: [
+      "Adobe CS (Photoshop, Illustrator)",
+      "UI/UX principles",
+      "Mobile-first design",
+    ],
   },
-  { bin: "Tools & practice", items: ["Git / GitHub", "VS Code", "JetBrains IDEs", "Agile / Scrum"] },
+  {
+    bin: "Tools & practice",
+    items: ["Git / GitHub", "VS Code", "JetBrains IDEs", "Agile / Scrum"],
+  },
 ]
 
 export const languages = [

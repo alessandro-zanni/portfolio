@@ -20,8 +20,12 @@ export function Marks() {
           <li key={mark.title} className="flex gap-3">
             <Brick tone="brick" className="mt-0.5 size-6 shrink-0" />
             <div>
-              <p className="text-sm font-bold tracking-tight text-ink">{mark.title}</p>
-              <p className="mt-0.5 text-xs leading-snug text-ink-soft">{mark.note}</p>
+              <p className="text-sm font-bold tracking-tight text-ink">
+                {mark.title}
+              </p>
+              <p className="mt-0.5 text-xs leading-snug text-ink-soft">
+                {mark.note}
+              </p>
             </div>
           </li>
         ))}
@@ -32,7 +36,7 @@ export function Marks() {
 
 export function Masthead() {
   return (
-    <header id="top" className="grid-ground border-b-2 border-ink">
+    <header id="top" className="border-b-2 border-ink grid-ground">
       <div className="mx-auto max-w-5xl px-5 pt-12 pb-8 sm:px-8 sm:pt-16 sm:pb-10">
         <div className="grid gap-x-12 gap-y-8 lg:grid-cols-[1fr_17rem]">
           <div className="min-w-0">
@@ -74,7 +78,9 @@ export function Masthead() {
                   className="flex items-baseline justify-between gap-3 border-b border-plate pb-2 last:border-0 last:pb-0"
                 >
                   <dt className="text-sm text-ink-soft">{row.label}</dt>
-                  <dd className="text-right text-sm font-semibold text-ink">{row.value}</dd>
+                  <dd className="text-right text-sm font-semibold text-ink">
+                    {row.value}
+                  </dd>
                 </div>
               ))}
             </dl>

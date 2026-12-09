@@ -16,7 +16,11 @@ export function remarkUnwrapImages() {
     function visit(node: MdastNode) {
       if (!node.children) return
       node.children = node.children.flatMap((child) => {
-        if (child.type === "paragraph" && child.children?.length === 1 && child.children[0].type === "image") {
+        if (
+          child.type === "paragraph" &&
+          child.children?.length === 1 &&
+          child.children[0].type === "image"
+        ) {
           return child.children[0]
         }
         visit(child)
@@ -42,10 +46,23 @@ export function mdxComponents(): MDXComponents {
       />
     ),
     h3: (props) => (
-      <h3 className="mt-6 font-display text-base tracking-tight text-ink uppercase" {...props} />
+      <h3
+        className="mt-6 font-display text-base tracking-tight text-ink uppercase"
+        {...props}
+      />
     ),
-    p: (props) => <p className="mt-3 max-w-[64ch] text-sm leading-relaxed text-ink" {...props} />,
-    ul: (props) => <ul className="mt-3 flex max-w-[64ch] flex-col gap-2 text-sm text-ink" {...props} />,
+    p: (props) => (
+      <p
+        className="mt-3 max-w-[64ch] text-sm leading-relaxed text-ink"
+        {...props}
+      />
+    ),
+    ul: (props) => (
+      <ul
+        className="mt-3 flex max-w-[64ch] flex-col gap-2 text-sm text-ink"
+        {...props}
+      />
+    ),
     li: ({ children }) => (
       <li className="flex gap-2.5">
         <span aria-hidden="true" className="mt-2 size-1.5 shrink-0 bg-bolt" />
@@ -53,11 +70,17 @@ export function mdxComponents(): MDXComponents {
       </li>
     ),
     a: (props) => (
-      <a className="font-medium text-bolt underline-offset-4 hover:underline" {...props} />
+      <a
+        className="font-medium text-bolt underline-offset-4 hover:underline"
+        {...props}
+      />
     ),
     strong: (props) => <strong className="font-semibold text-ink" {...props} />,
     code: (props) => (
-      <code className="border border-ink bg-paper px-1 py-0.5 font-mono text-[0.8em]" {...props} />
+      <code
+        className="border border-ink bg-paper px-1 py-0.5 font-mono text-[0.8em]"
+        {...props}
+      />
     ),
     img: ({ src, alt }) => (
       <Plate className="mt-5 overflow-hidden p-1.5">

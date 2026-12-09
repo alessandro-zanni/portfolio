@@ -5,7 +5,7 @@ import { ActionLink, Plate } from "@/components/portfolio/kit"
 
 export default function NotFound() {
   return (
-    <main className="grid-ground grid min-h-svh place-items-center bg-blueprint px-5 py-16">
+    <main className="grid min-h-svh place-items-center bg-blueprint grid-ground px-5 py-16">
       <Plate className="w-full max-w-md p-6 sm:p-8">
         <div className="flex items-center gap-3" aria-hidden="true">
           <Brick ghost className="size-9 shrink-0" />

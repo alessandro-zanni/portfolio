@@ -12,7 +12,11 @@ const featured = projects.filter((project) => project.featured)
 
 export function Projects() {
   return (
-    <section id="projects" aria-labelledby="projects-heading" className="scroll-mt-24">
+    <section
+      id="projects"
+      aria-labelledby="projects-heading"
+      className="scroll-mt-24"
+    >
       <SectionHead
         id="projects"
         n="02"
@@ -33,7 +37,11 @@ export function Projects() {
               bullets={project.bullets}
               last={i === featured.length - 1}
             >
-              <Link href={`/projects/${project.slug}`} tabIndex={-1} aria-hidden="true">
+              <Link
+                href={`/projects/${project.slug}`}
+                tabIndex={-1}
+                aria-hidden="true"
+              >
                 <Plate className="mt-4 max-w-md p-1.5">
                   {/* eslint-disable-next-line @next/next/no-img-element -- covers mix svg/jpg, generated locally */}
                   <img
@@ -46,7 +54,10 @@ export function Projects() {
               </Link>
               <StackTags items={project.stack} />
               <div className="mt-4 flex flex-wrap gap-3">
-                <ActionLink href={`/projects/${project.slug}`} variant="primary">
+                <ActionLink
+                  href={`/projects/${project.slug}`}
+                  variant="primary"
+                >
                   Case study
                   <ArrowRight className="size-4" aria-hidden="true" />
                 </ActionLink>

@@ -53,7 +53,11 @@ export default function Page() {
       <Masthead />
       <StepTracker />
       <Marks />
-      <main id="content" tabIndex={-1} className="grid-ground focus:outline-none">
+      <main
+        id="content"
+        tabIndex={-1}
+        className="grid-ground focus:outline-none"
+      >
         <div className="mx-auto flex max-w-5xl flex-col gap-16 px-5 py-14 sm:px-8 sm:py-20">
           <Experience />
           <Projects />
