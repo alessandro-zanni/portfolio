@@ -15,7 +15,7 @@ export default function GlobalError({
     <html lang="en">
       <body className="antialiased">
         <title>Something went wrong</title>
-        <main className="grid-ground grid min-h-svh place-items-center bg-blueprint px-5 py-16">
+        <main className="grid min-h-svh place-items-center bg-blueprint grid-ground px-5 py-16">
           <Plate className="w-full max-w-md p-6 sm:p-8">
             <Brick className="size-9" />
 

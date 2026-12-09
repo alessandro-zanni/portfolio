@@ -67,7 +67,15 @@ export const projects: ProjectMeta[] = [
       "Question answering over public drug labels (openFDA), where every answer cites the label section it comes from",
     status: "in-progress",
     period: "2026 – present",
-    stack: ["Python", "FastAPI", "PostgreSQL", "pgvector", "AWS Bedrock", "Terraform", "React"],
+    stack: [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "pgvector",
+      "AWS Bedrock",
+      "Terraform",
+      "React",
+    ],
     links: { repo: "https://github.com/alessandro-zanni/drug-label-rag" },
     cover: "/projects/drug-label-rag/cover.svg",
     bullets: [
@@ -83,10 +91,18 @@ export const projects: ProjectMeta[] = [
     featured: true,
     role: "Sole developer, with a domain product owner",
     piece: "Youth football scouting platform",
-    subtitle: "Field evaluation and player ranking system for a youth football academy",
+    subtitle:
+      "Field evaluation and player ranking system for a youth football academy",
     status: "in-progress",
     period: "2026 – present",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Supabase", "Vercel"],
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Supabase",
+      "Vercel",
+    ],
     cover: "/projects/scouty/cover.jpg",
     bullets: [
       "Mobile-first observation forms: scouts score players across eight common axes plus role-specific detail, right from the field",
@@ -106,7 +122,15 @@ export const projects: ProjectMeta[] = [
       "Custom business management system for offer and client management (B2B sales operations platform)",
     status: "shipped",
     period: "2025",
-    stack: ["Next.js", "React", "Node.js", "Supabase", "PostgreSQL", "Vercel", "TypeScript"],
+    stack: [
+      "Next.js",
+      "React",
+      "Node.js",
+      "Supabase",
+      "PostgreSQL",
+      "Vercel",
+      "TypeScript",
+    ],
     cover: "/projects/crm-platform/cover.jpg",
     bullets: [
       "Built a modern web application enabling the sales team to manage client offers, quotations, and business workflows",
@@ -125,7 +149,14 @@ export const projects: ProjectMeta[] = [
       "Fitness coaching web app: clients log their day, the coach follows the trend over time",
     status: "in-progress",
     period: "2026 – present",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Supabase", "Vercel"],
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Supabase",
+      "Vercel",
+    ],
     links: { demo: "https://bodytrack.it" },
     cover: "/projects/bodytrack/cover.jpg",
     bullets: [
@@ -140,10 +171,18 @@ export const projects: ProjectMeta[] = [
     kind: "client",
     role: "Freelance, brief to deploy",
     piece: "Client sites, end to end",
-    subtitle: "Responsive corporate and portfolio websites for multiple B2B and B2C clients",
+    subtitle:
+      "Responsive corporate and portfolio websites for multiple B2B and B2C clients",
     status: "shipped",
     period: "2023 – 2026",
-    stack: ["HTML5", "CSS3", "JavaScript", "Astro", "Next.js", "various backend frameworks"],
+    stack: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Astro",
+      "Next.js",
+      "various backend frameworks",
+    ],
     cover: "/projects/freelance-web-solutions/cover.jpg",
     bullets: [
       "Multiple production websites with custom integrations and SEO optimization",
@@ -161,7 +200,14 @@ export const projects: ProjectMeta[] = [
       "Flight history with a route map and statistics, filled automatically from airline confirmation emails",
     status: "shipped",
     period: "2026",
-    stack: ["Next.js", "TypeScript", "Supabase", "MapLibre", "Claude API", "Cloudflare Workers"],
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "MapLibre",
+      "Claude API",
+      "Cloudflare Workers",
+    ],
     links: { repo: "https://github.com/alessandro-zanni/flightlog" },
     cover: "/projects/flightlog/cover.svg",
     bullets: [
@@ -204,7 +250,8 @@ export const projects: ProjectMeta[] = [
     kind: "oss",
     role: "Author and maintainer",
     piece: "Open-source Kodi addon",
-    subtitle: "Unofficial Kodi addon to browse and play the photos and videos on an Immich server",
+    subtitle:
+      "Unofficial Kodi addon to browse and play the photos and videos on an Immich server",
     status: "shipped",
     period: "2026",
     stack: ["Python"],
@@ -228,7 +275,9 @@ export const projects: ProjectMeta[] = [
     status: "shipped",
     period: "2026",
     stack: ["Rust", "React Native", "Expo", "Swift"],
-    links: { repo: "https://github.com/LargeModGames/spotatui/pulls?q=author%3Aalessandro-zanni" },
+    links: {
+      repo: "https://github.com/LargeModGames/spotatui/pulls?q=author%3Aalessandro-zanni",
+    },
     cover: "/projects/open-source-contributions/cover.svg",
     bullets: [
       "spotatui: two merged PRs — two playback freezes fixed and alternative audio sources enabled on macOS, plus nested-folder scanning for local libraries",

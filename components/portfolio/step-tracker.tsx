@@ -93,10 +93,14 @@ export function StepTracker() {
                   aria-current={on ? "true" : undefined}
                   className={cn(
                     "flex min-h-11 items-center gap-1.5 border-2 border-ink px-2.5 text-xs font-semibold tracking-tight transition-colors",
-                    on ? "bg-bolt-fill text-primary-foreground" : "bg-paper text-ink hover:bg-muted"
+                    on
+                      ? "bg-bolt-fill text-primary-foreground"
+                      : "bg-paper text-ink hover:bg-muted"
                   )}
                 >
-                  <span className="font-mono text-[0.7rem] opacity-70">{step.n}</span>
+                  <span className="font-mono text-[0.7rem] opacity-70">
+                    {step.n}
+                  </span>
                   <span>{step.label}</span>
                 </a>
               </li>

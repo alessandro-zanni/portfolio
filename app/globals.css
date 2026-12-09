@@ -5,182 +5,188 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-    --font-sans: var(--font-sans);
-    --font-display: var(--font-display);
-    --font-mono: var(--font-mono);
-    --font-heading: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
+  --font-heading: var(--font-display);
 
-    /* Instruction-book world */
-    --color-blueprint: var(--blueprint);
-    --color-blueprint-line: var(--blueprint-line);
-    --color-paper: var(--paper);
-    --color-ink: var(--ink);
-    --color-ink-soft: var(--ink-soft);
-    --color-brick: var(--brick);
-    --color-bolt: var(--bolt);
-    --color-bolt-fill: var(--bolt-fill);
-    --color-stud: var(--stud);
-    --color-plate: var(--plate);
+  /* Instruction-book world */
+  --color-blueprint: var(--blueprint);
+  --color-blueprint-line: var(--blueprint-line);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-brick: var(--brick);
+  --color-bolt: var(--bolt);
+  --color-bolt-fill: var(--bolt-fill);
+  --color-stud: var(--stud);
+  --color-plate: var(--plate);
 
-    /* shadcn tokens mapped onto the world so stock components stay coherent */
-    --color-background: var(--background);
-    --color-foreground: var(--foreground);
-    --color-card: var(--card);
-    --color-card-foreground: var(--card-foreground);
-    --color-popover: var(--popover);
-    --color-popover-foreground: var(--popover-foreground);
-    --color-primary: var(--primary);
-    --color-primary-foreground: var(--primary-foreground);
-    --color-secondary: var(--secondary);
-    --color-secondary-foreground: var(--secondary-foreground);
-    --color-muted: var(--muted);
-    --color-muted-foreground: var(--muted-foreground);
-    --color-accent: var(--accent);
-    --color-accent-foreground: var(--accent-foreground);
-    --color-destructive: var(--destructive);
-    --color-border: var(--border);
-    --color-input: var(--input);
-    --color-ring: var(--ring);
+  /* shadcn tokens mapped onto the world so stock components stay coherent */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
 
-    --radius-sm: 3px;
-    --radius-md: 5px;
-    --radius-lg: 8px;
-    --radius-xl: 12px;
+  --radius-sm: 3px;
+  --radius-md: 5px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
 }
 
 :root {
-    --blueprint: #a9dffb;
-    --blueprint-line: #7cc4ef;
-    --paper: #ffffff;
-    --ink: #10100f;
-    --ink-soft: #2a4658;
-    --brick: #e02b26;
-    --bolt: #0f6fc4;
-    /* Fill behind white text — must clear 4.5:1 with #fff. Same as --bolt in light. */
-    --bolt-fill: #0f6fc4;
-    --stud: #f5c000;
-    --plate: #d7dbde;
+  --blueprint: #a9dffb;
+  --blueprint-line: #7cc4ef;
+  --paper: #ffffff;
+  --ink: #10100f;
+  --ink-soft: #2a4658;
+  --brick: #e02b26;
+  --bolt: #0f6fc4;
+  /* Fill behind white text — must clear 4.5:1 with #fff. Same as --bolt in light. */
+  --bolt-fill: #0f6fc4;
+  --stud: #f5c000;
+  --plate: #d7dbde;
 
-    --background: var(--blueprint);
-    --foreground: var(--ink);
-    --card: var(--paper);
-    --card-foreground: var(--ink);
-    --popover: var(--paper);
-    --popover-foreground: var(--ink);
-    --primary: var(--bolt-fill);
-    --primary-foreground: #ffffff;
-    --secondary: #ffffff;
-    --secondary-foreground: var(--ink);
-    --muted: #cbe9fb;
-    --muted-foreground: var(--ink-soft);
-    --accent: var(--stud);
-    --accent-foreground: var(--ink);
-    --destructive: var(--brick);
-    --border: var(--ink);
-    --input: var(--ink);
-    --ring: var(--bolt);
-    --radius: 5px;
+  --background: var(--blueprint);
+  --foreground: var(--ink);
+  --card: var(--paper);
+  --card-foreground: var(--ink);
+  --popover: var(--paper);
+  --popover-foreground: var(--ink);
+  --primary: var(--bolt-fill);
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: var(--ink);
+  --muted: #cbe9fb;
+  --muted-foreground: var(--ink-soft);
+  --accent: var(--stud);
+  --accent-foreground: var(--ink);
+  --destructive: var(--brick);
+  --border: var(--ink);
+  --input: var(--ink);
+  --ring: var(--bolt);
+  --radius: 5px;
 
-    --selection-bg: var(--stud);
-    --selection-fg: var(--ink);
-    --grid-unit: 26px;
+  --selection-bg: var(--stud);
+  --selection-fg: var(--ink);
+  --grid-unit: 26px;
 }
 
 .dark {
-    /* the "night build" — a proof of the same instruction sheet, printed on blue-black */
-    --blueprint: #08213c;
-    --blueprint-line: #1c4370;
-    --paper: #0f2b48;
-    --ink: #eef5fd;
-    --ink-soft: #a6c6df;
-    --brick: #ff6152;
-    /* Link text on the blue-black paper — lightened to clear 4.5:1 (was #2f86cf, 3.7:1). */
-    --bolt: #5aa9e8;
-    /* Fill behind white text — darkened to clear 4.5:1 with #fff (5.4:1). */
-    --bolt-fill: #1f6cb0;
-    --stud: #ffcf33;
-    --plate: #5b7ba6;
+  /* the "night build" — a proof of the same instruction sheet, printed on blue-black */
+  --blueprint: #08213c;
+  --blueprint-line: #1c4370;
+  --paper: #0f2b48;
+  --ink: #eef5fd;
+  --ink-soft: #a6c6df;
+  --brick: #ff6152;
+  /* Link text on the blue-black paper — lightened to clear 4.5:1 (was #2f86cf, 3.7:1). */
+  --bolt: #5aa9e8;
+  /* Fill behind white text — darkened to clear 4.5:1 with #fff (5.4:1). */
+  --bolt-fill: #1f6cb0;
+  --stud: #ffcf33;
+  --plate: #5b7ba6;
 
-    --background: var(--blueprint);
-    --foreground: var(--ink);
-    --card: var(--paper);
-    --card-foreground: var(--ink);
-    --popover: var(--paper);
-    --popover-foreground: var(--ink);
-    --primary: var(--bolt-fill);
-    --primary-foreground: #ffffff;
-    --secondary: var(--paper);
-    --secondary-foreground: var(--ink);
-    --muted: #16304c;
-    --muted-foreground: var(--ink-soft);
-    --accent: var(--stud);
-    --accent-foreground: #06121f;
-    --destructive: var(--brick);
-    --border: var(--ink);
-    --input: var(--ink);
-    --ring: var(--bolt);
+  --background: var(--blueprint);
+  --foreground: var(--ink);
+  --card: var(--paper);
+  --card-foreground: var(--ink);
+  --popover: var(--paper);
+  --popover-foreground: var(--ink);
+  --primary: var(--bolt-fill);
+  --primary-foreground: #ffffff;
+  --secondary: var(--paper);
+  --secondary-foreground: var(--ink);
+  --muted: #16304c;
+  --muted-foreground: var(--ink-soft);
+  --accent: var(--stud);
+  --accent-foreground: #06121f;
+  --destructive: var(--brick);
+  --border: var(--ink);
+  --input: var(--ink);
+  --ring: var(--bolt);
 
-    --selection-bg: var(--stud);
-    --selection-fg: #06121f;
+  --selection-bg: var(--stud);
+  --selection-fg: #06121f;
 }
 
 @layer base {
   * {
     @apply border-border;
-    }
+  }
   body {
     @apply bg-background text-foreground;
     font-synthesis-weight: none;
-    }
-  button:not(:disabled), [role="button"]:not(:disabled) {
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
     cursor: pointer;
-    }
+  }
   html {
     @apply font-sans;
     -webkit-tap-highlight-color: transparent;
-    }
+  }
 
   /* Browser surfaces wear the world, not the UA defaults */
   ::selection {
     background: var(--selection-bg);
     color: var(--selection-fg);
-    }
+  }
   :focus-visible {
     outline: 3px solid var(--bolt);
     outline-offset: 2px;
-    }
+  }
   html {
     scrollbar-color: var(--ink-soft) transparent;
-    }
+  }
   ::-webkit-scrollbar {
     width: 12px;
     height: 12px;
-    }
+  }
   ::-webkit-scrollbar-thumb {
     background: var(--ink-soft);
     border: 3px solid var(--blueprint);
     border-radius: 999px;
-    }
+  }
   ::-webkit-scrollbar-track {
     background: transparent;
-    }
+  }
 }
 
 /* The instruction page: a whisper of a stud grid on the sky-blue ground */
 @utility grid-ground {
-  background-image:
-    radial-gradient(
-      color-mix(in oklab, var(--blueprint-line) 45%, transparent) 1px,
-      transparent 1.5px
-    );
+  background-image: radial-gradient(
+    color-mix(in oklab, var(--blueprint-line) 45%, transparent) 1px,
+    transparent 1.5px
+  );
   background-size: var(--grid-unit) var(--grid-unit);
   background-position: center top;
 }
 
 /* One authored motion: a new piece settling onto the stack (see .reveal-piece) */
 @keyframes press-set {
-  0%   { transform: scale(1.03); opacity: 0; }
-  100% { transform: scale(1); opacity: 1; }
+  0% {
+    transform: scale(1.03);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
 }
 
 @utility animate-press-set {
@@ -201,7 +207,9 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;

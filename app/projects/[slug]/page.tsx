@@ -49,7 +49,12 @@ export default async function ProjectPage({
   const project = getProject(slug)
   if (!project) notFound()
 
-  const filePath = path.join(process.cwd(), "content", "projects", `${slug}.mdx`)
+  const filePath = path.join(
+    process.cwd(),
+    "content",
+    "projects",
+    `${slug}.mdx`
+  )
   const source = await readFile(filePath, "utf-8")
   const { content } = await compileMDX({
     source,
@@ -69,7 +74,7 @@ export default async function ProjectPage({
 
   return (
     <div className="min-h-svh bg-blueprint">
-      <header className="grid-ground border-b-2 border-ink">
+      <header className="border-b-2 border-ink grid-ground">
         <div className="mx-auto max-w-5xl px-5 pt-10 pb-8 sm:px-8 sm:pt-14 sm:pb-10">
           <Link
             href="/projects"
@@ -85,7 +90,9 @@ export default async function ProjectPage({
             </h1>
             <div className="flex shrink-0 items-center gap-3">
               <PieceTag>{statusLabel(project.status)}</PieceTag>
-              <span className="font-mono text-xs text-ink-soft">{project.period}</span>
+              <span className="font-mono text-xs text-ink-soft">
+                {project.period}
+              </span>
             </div>
           </div>
           <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-soft sm:text-base">
@@ -108,7 +115,9 @@ export default async function ProjectPage({
           <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_17rem]">
             <aside className="lg:order-2">
               <Plate className="p-5 lg:sticky lg:top-8">
-                <h2 className="font-display text-sm tracking-tight text-ink uppercase">Fact sheet</h2>
+                <h2 className="font-display text-sm tracking-tight text-ink uppercase">
+                  Fact sheet
+                </h2>
                 <dl className="mt-3 flex flex-col gap-3 text-sm">
                   {facts.map(([term, value]) => (
                     <div key={term}>
@@ -141,7 +150,10 @@ export default async function ProjectPage({
             aria-label="More projects"
             className="mt-16 grid gap-4 border-t-2 border-ink pt-6 sm:grid-cols-2"
           >
-            <Link href={`/projects/${prev.slug}`} className="group flex flex-col gap-1">
+            <Link
+              href={`/projects/${prev.slug}`}
+              className="group flex flex-col gap-1"
+            >
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-bolt uppercase">
                 <ArrowLeft className="size-3.5" aria-hidden="true" />
                 Previous

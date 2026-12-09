@@ -2,7 +2,13 @@ import type { NextConfig } from "next"
 
 const nextConfig: NextConfig = {
   async redirects() {
-    return [{ source: "/projects/traccia", destination: "/projects/bodytrack", permanent: true }]
+    return [
+      {
+        source: "/projects/traccia",
+        destination: "/projects/bodytrack",
+        permanent: true,
+      },
+    ]
   },
   async headers() {
     return [

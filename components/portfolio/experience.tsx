@@ -7,7 +7,11 @@ export function Experience() {
   const n = experience.length
 
   return (
-    <section id="experience" aria-labelledby="experience-heading" className="scroll-mt-24">
+    <section
+      id="experience"
+      aria-labelledby="experience-heading"
+      className="scroll-mt-24"
+    >
       <SectionHead
         id="experience"
         n="01"

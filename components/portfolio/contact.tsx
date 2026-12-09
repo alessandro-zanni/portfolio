@@ -11,13 +11,27 @@ const rest = links.filter((l) => l.label !== "email")
 
 const contactRows = [
   { label: "email", href: email.href, handle: profile.email, blank: false },
-  ...rest.map((l) => ({ label: l.label, href: l.href, handle: l.handle, blank: true })),
+  ...rest.map((l) => ({
+    label: l.label,
+    href: l.href,
+    handle: l.handle,
+    blank: true,
+  })),
 ]
 
 export function Contact() {
   return (
-    <section id="contact" aria-labelledby="contact-heading" className="scroll-mt-24">
-      <SectionHead id="contact" n="04" title="Contact" note="Build complete. Here's how to reach the builder." />
+    <section
+      id="contact"
+      aria-labelledby="contact-heading"
+      className="scroll-mt-24"
+    >
+      <SectionHead
+        id="contact"
+        n="04"
+        title="Contact"
+        note="Build complete. Here's how to reach the builder."
+      />
 
       <Plate className="mt-8 p-5 sm:p-7">
         <div className="flex flex-wrap items-center gap-4">
@@ -27,8 +41,8 @@ export function Contact() {
             <Brick tone="stud" className="size-8" />
           </div>
           <p className="min-w-0 flex-1 text-sm text-ink-soft">
-            Open to full-stack and AI-engineering roles, and to freelance builds. Based in{" "}
-            {profile.location}.
+            Open to full-stack and AI-engineering roles, and to freelance
+            builds. Based in {profile.location}.
           </p>
         </div>
 

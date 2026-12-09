@@ -1,6 +1,6 @@
 export function Colophon() {
   return (
-    <footer className="grid-ground border-t-2 border-ink">
+    <footer className="border-t-2 border-ink grid-ground">
       <div className="mx-auto max-w-5xl px-5 py-10 sm:px-8">
         <p className="text-[0.72rem] font-bold tracking-[0.16em] text-ink-soft uppercase">
           Colophon
